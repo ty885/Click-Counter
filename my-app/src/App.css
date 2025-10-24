@@ -1,0 +1,89 @@
+/* Reset and layout */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #e0eafc, #cfdef3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  text-align: center;
+}
+
+.counter-box {
+  background: white;
+  padding: 3rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+  max-width: 90vw;
+}
+
+/* Counter text */
+.counter {
+  font-size: 5rem;
+  margin-bottom: 2rem;
+  transition: transform 0.3s ease, opacity 0.3s ease, color 0.3s ease;
+}
+
+.counter.animate {
+  transform: scale(1.2);
+  opacity: 0.7;
+}
+
+/* Button styles */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.btn {
+  background-color: rgba(255, 255, 255, 0);
+  border: none;
+  border-radius: 10px;
+  padding: 0.8rem 1.8rem;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* Button color variations */
+.increase {
+  background: #4caf50;
+  color: white;
+}
+
+.decrease {
+  background: #f44336;
+  color: white;
+}
+
+.reset {
+  background: #555;
+  color: white;
+}
+
+/* Responsive layout */
+@media (max-width: 600px) {
+  .counter {
+    font-size: 3.5rem;
+  }
+
+  .btn {
+    padding: 0.6rem 1.2rem;
+    font-size: 1rem;
+  }
+}
+
